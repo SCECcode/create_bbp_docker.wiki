@@ -79,3 +79,7 @@ When the image starts, the user is presented with the commnand line in terminal 
 In the /app/target, the configuration and output directories for BBP. The files in /app/target/outdata are bbp simulation results. Users can run $ run_bbp.py and the bbp software will ask them a series of questions, setup and run a bbp simulation, and the results will be saved to the /app/target/outdata directory.
 
 When users is completed running bbp simulations, then can exit the container. The output files produced by the container will be preserved on their local computer in their "target" directory, like the example /Users/maechlin/bbp_docker/target.
+
+Setting the Stack Size
+------
+The Docker run command requires a parameter to increase the stack size. This is now included in the run_bbp.sh. Two keys were: correct abbreaivation for "stack size". Also, using size=-1 (which is equivalent to unlimited), since the command line doesn't accept the "unlimited" as text. Once the image starts, you can confirm the updated limits with: $ulimit -a
