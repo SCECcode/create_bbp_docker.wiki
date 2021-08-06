@@ -31,5 +31,12 @@ $git clone --single-branch --branch <branchname> <remote-repo>
 $git clone --single-branch --branch dev https://github.com/sceccode/bbp.git
 ```
 
-
+Retrieve large files
 ====
+```
+Anaconda
+500m velocity model
+http://hypocenter.usc.edu/research/bbp/versions/19.4.0/nr-validation-19.4.0.tar.gz
+http://hypocenter.usc.edu/research/bbp/versions/19.4.0/whittier-validation-19.4.0.tar.gz
+http://hypocenter.usc.edu/research/bbp/versions/19.4.0/chino-hills-validation-19.4.0.tar.gz
+```
