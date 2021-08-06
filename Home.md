@@ -1,20 +1,23 @@
 The scripts in this repo are used to build docker images from the bbp distribution. 
 
-Benefits of BBP Docker
+Motivation for Creating a BBP Docker Image
 ------
+We are using Docker to help distribute our scientific software. Users that retrieve SCEC software from Dockerhub can install and run it on a wide variety of computers and operating systems. SCEC software is designed for use on Linux computer environments, becauses most academic HPC clusters are Linux-based systems. The Docker version of BBP will run on Linux, but also on Mac and Windows computers.
 
-Our SCEC group is using Docker to help distribute our scientific software. Users that retrieve SCEC software from Dockerhub and the software will install and run on a wide variety of computers and operating systems. SCEC software is designed for use on Linux computer environments, becauses most academic HPC clusters are Linux-based systems. The Docker version of BBP will run on Linux, but also on Mac and Windows computers.
+Preparing to Run BBP Docker
+-------
+Here we describe a typical installation for BBP Docker. Assume the user has a Mac computer and they want to run BBP.
+The user should install Docker on their Computer. The user should create a Dockerhub account. The User should select a directory on their Mac, where they want the BBP simulation results to be saved. We will call this the "bbp home" directory. Within the home directory, the user creates a subdirectory, called "target". As an example, on my Mac, my bbp home directory is /Users/maechlin/bbp_docker, and my bbp data directory is /Users/maechlin/bbp_docker/target.
 
-BBP Docker User Experience
------
+A key issue is how files are shared between the Docker image, and the users computer. Files are shared in the "target" directory mentioned above. Look at the run_bbp.sh script in this repo to see how to invoke BBP and how to mount the right directories. 
 
-Configuring to Run BBP Docker
------
-The BBP Docker installation assumes that the bbp software and data separates into two may storage areas:
+Once the BBP docker image is available from Dockerhub, users run the image from a terminal window on their computer. The Docker daemon must be running. When the user issues the docker run command, the image starts and creates a container. When the container is running, the terminal windown changes. It shows the users logged into a centos linux computer, as user bbp, in a directory /app/target.
 
-Installation
+The files in the /app/target are the same files in their local computer at /Users/maechlin/bbp_docker/target directory.
+
+Building the BBP Docker Image
 ----
-Clone the bbp_docker git repo to get scripts used in docker build
+The scripts in this directory are used to build the BBP Docker image. Start the process, by selecting a working directory on your development computer (a Mac for example), then cloning the bbp_docker git repo to retrieve scripts used in docker build.
 
 On Mac:
 ```
@@ -71,3 +74,8 @@ This directory contains a script that will run the docker bbp image:
 ```
 $run_bbp.sh
 ```
+When the image starts, the user is presented with the commnand line in terminal window on a centos-8 system that has BBP installed. The user name is bbp. The working directory is /app/target.
+
+In the /app/target, the configuration and output directories for BBP. The files in /app/target/outdata are bbp simulation results. Users can run $ run_bbp.py and the bbp software will ask them a series of questions, setup and run a bbp simulation, and the results will be saved to the /app/target/outdata directory.
+
+When users is completed running bbp simulations, then can exit the container. The output files produced by the container will be preserved on their local computer in their "target" directory, like the example /Users/maechlin/bbp_docker/target.
