@@ -1,6 +1,7 @@
 Welcome to the bbp_docker wiki!
 
-== Installation ==
+Installation
+=============
 Clone the bbp_docker git repo to get scripts used in docker build
 
 On Mac:
