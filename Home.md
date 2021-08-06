@@ -1,4 +1,15 @@
-Welcome to the bbp_docker wiki!
+The scripts in this repo are used to build docker images from the bbp distribution. 
+
+Benefits of BBP Docker
+=====================
+Our SCEC group is using Docker to help distribute our scientific software. Users that retrieve SCEC software from Dockerhub and the software will install and run on a wide variety of computers and operating systems. SCEC software is designed for use on Linux computer environments, becauses most academic HPC clusters are Linux-based systems. The Docker version of BBP will run on Linux, but also on Mac and Windows computers.
+
+BBP Docker User Experience
+==========================
+
+Configuring to Run BBP Docker
+============================
+The BBP Docker installation assumes that the bbp software and data separates into two may storage areas:
 
 Installation
 =============
@@ -19,3 +30,6 @@ Syntax for single branch clone
 $git clone --single-branch --branch <branchname> <remote-repo>
 $git clone --single-branch --branch dev https://github.com/sceccode/bbp.git
 ```
+
+
+====
