@@ -68,6 +68,10 @@ $ docker tag -t sceccode/bbp_19_4:MMDDHHMM
 $docker push sceccode/bbp_19_4:MMDDHHMM
 ````
 
+Setting the Stack Size
+------
+The Docker run command requires a parameter to increase the stack size. This is now included in the run_bbp.sh. Two keys were: correct abbreaivation for "stack size". Also, using size=-1 (which is equivalent to unlimited), since the command line doesn't accept the "unlimited" as text. Once the image starts, you can confirm the updated limits with: $ulimit -a
+
 Using the Image
 ----
 This directory contains a script that will run the docker bbp image:
@@ -80,6 +84,3 @@ In the /app/target, the configuration and output directories for BBP. The files 
 
 When users is completed running bbp simulations, then can exit the container. The output files produced by the container will be preserved on their local computer in their "target" directory, like the example /Users/maechlin/bbp_docker/target.
 
-Setting the Stack Size
-------
-The Docker run command requires a parameter to increase the stack size. This is now included in the run_bbp.sh. Two keys were: correct abbreaivation for "stack size". Also, using size=-1 (which is equivalent to unlimited), since the command line doesn't accept the "unlimited" as text. Once the image starts, you can confirm the updated limits with: $ulimit -a
