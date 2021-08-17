@@ -16,5 +16,5 @@ Once the BBP docker image is available from Dockerhub, users run the image from 
 The files in the /app/target are the same files in their local computer at /Users/maechlin/bbp_docker/target directory.
 
 Two Main Activities:
-[Building Docker Image]
-[Running Docker Image]
+(Building Docker Image)
+(Running Docker Image)
