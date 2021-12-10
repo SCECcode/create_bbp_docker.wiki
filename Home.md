@@ -16,7 +16,7 @@ Once the BBP docker image is available from Dockerhub, users run the image from 
 The files in the /app/target are the same files in their local computer at /Users/maechlin/bbp_docker/target directory.
 
 BBP Developers can use these instructions to build a new BBP Docker image.
-[1] [How to Build a BBP Docker Image](https://github.com/sceccode/bbp_docker/wiki/Building Docker Image)
+[1] [How to Build a BBP Docker Image](https://github.com/sceccode/bbp_docker/wiki/Building_Docker_Image)
 
 BBP Users can use these instructions to run the BBP Docker image that they retrieve from Dockerhub.
-[2] [How to Run a BBP Docker Image](https://github.com/sceccode/bbp_docker/wiki/Running Docker Image)
+[2] [How to Run a BBP Docker Image](https://github.com/sceccode/bbp_docker/wiki/Running_Docker_Image)
